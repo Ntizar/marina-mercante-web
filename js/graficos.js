@@ -167,7 +167,12 @@
       c += t(X0 - 12, y + 30, g.d, { anchor: 'end', size: 10.5, fill: TENUE });
       c += rect(X0, y, X1 - X0, 20, { fill: '#f3f1ec' });
       c += rect(X0, y, w, 20, { fill: i === 0 ? ACENTO : '#9db4c2' });
-      c += t(X0 + w + 8, y + 14, g.n + (g.n === 1 ? ' documento' : ' documentos'), { size: 11.5, weight: 600 });
+      var etq = g.n + (g.n === 1 ? ' documento' : ' documentos');
+      if (X0 + w + 8 + etq.length * 6.4 > X1 + 50) {
+        c += t(X0 + w - 8, y + 14, etq, { size: 11.5, weight: 600, fill: '#fff', anchor: 'end' });
+      } else {
+        c += t(X0 + w + 8, y + 14, etq, { size: 11.5, weight: 600 });
+      }
     });
     var yf = 18 + grupos.length * 52 + 4;
     c += t(0, yf, 'Total: 19 documentos. Once se presentan con la solicitud; el resto se acumulan al final y son los que más se olvidan.', { size: 11, fill: TENUE });
@@ -194,8 +199,9 @@
       c += t(x + bw / 2, y + 39, p.k, { anchor: 'middle', size: 10, fill: TENUE });
       if (i < n - 1) c += flecha(x + bw + 1, y + 23, x + bw + hueco - 1, y + 23, TENUE);
     });
-    c += t(0, 82, 'Son plazos de la convocatoria, contados desde la publicación en el BOE (que aún no ha ocurrido). El de resolución lo cuentan distinto las bases y la convocatoria: está anotado como hueco.', { size: 11, fill: TENUE });
-    return svg(W, 96, c, 'Cadena de plazos del expediente, de la solicitud al control de ocho años');
+    var nota = wrap('Son plazos de la convocatoria, contados desde la publicación en el BOE (que aún no ha ocurrido). El de resolución lo cuentan distinto las bases y la convocatoria: está anotado como hueco.', 148);
+    nota.forEach(function (l, i) { c += t(0, 80 + i * 15, l, { size: 11, fill: TENUE }); });
+    return svg(W, 80 + nota.length * 15 + 10, c, 'Cadena de plazos del expediente, de la solicitud al control de ocho años');
   }
 
   /* ---------------------------------------------------------------- 5. fases */
