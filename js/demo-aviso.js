@@ -10,7 +10,7 @@
   const caja = document.createElement("div");
   caja.setAttribute("role", "status");
   caja.style.cssText = [
-    "position:sticky", "top:0", "z-index:9999",
+    "position:relative", "z-index:9999",
     "display:flex", "gap:12px", "align-items:flex-start", "flex-wrap:wrap",
     "padding:14px 18px", "margin:0",
     "background:#0b3d5c", "color:#fff",
@@ -22,7 +22,7 @@
     '<strong style="font-weight:700">Versión de consulta.</strong>' +
     '<span style="flex:1;min-width:240px">' +
       (esPanel
-        ? "El panel de gestión lee de una base de datos (FastAPI + SQLite) que aquí no está publicada: muestra estados, plazos, documentos que faltan, firmas y exporta a Excel. En esta copia estática solo se explica qué mide."
+        ? "Copia estática con seis expedientes de ejemplo cargados desde la base de datos real: embudo, dinero, plazos, documentos y firmas se pueden mirar y filtrar, pero los cambios no se guardan y el Excel no se genera aquí."
         : "El formulario de 7 pasos guarda cada respuesta en una base de datos (FastAPI + SQLite) que aquí no está publicada. En esta copia estática se ve la estructura y la ayuda de cada campo, pero no se guarda nada.") +
     "</span>" +
     '<a href="index.html" style="color:#fff;text-decoration:underline;white-space:nowrap">← Volver a la guía</a>';
