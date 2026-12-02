@@ -134,7 +134,7 @@
     });
     var subs = [];
     bloques.forEach(function (b) { (b.sub || []).forEach(function (s) { subs.push({ s: s, color: colores[bloques.indexOf(b)] }); }); });
-    var y2 = 96, maxSub = 40, kSub = (X1 - X0 - 260) / maxSub;
+    var y2 = 96, maxSub = 40, kSub = (X1 - X0 - 260 - 130) / maxSub;  /* 130 px de aire para la etiqueta */
     subs.forEach(function (o, i) {
       var yy = y2 + i * 40, w = o.s.puntos * kSub;
       c += t(0, yy + 14, o.s.nombre, { size: 12.5, weight: 500 });
