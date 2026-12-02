@@ -1,0 +1,224 @@
+/* Formulario de solicitud: lo justo para que la página respire.
+   Los colores y el espaciado salen de los tokens de Aurora. */
+
+.mm-sol [hidden] {
+  display: none !important;
+}
+
+.mm-sol {
+  padding-block-end: 5.5rem; /* deja sitio al pie fijo */
+}
+
+.mm-sol-barra {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+  background: color-mix(in oklab, var(--nz-bg) 88%, transparent);
+}
+
+.mm-sol-barra__der {
+  display: flex;
+  align-items: center;
+  gap: var(--nz-space-2);
+  flex-wrap: wrap;
+}
+
+.mm-sol-aviso {
+  max-width: 78rem;
+  margin: var(--nz-space-3) auto 0;
+  padding-inline: var(--nz-space-4);
+}
+
+.mm-sol-main {
+  padding-block-start: var(--nz-space-5);
+}
+
+.mm-sol-stepper {
+  margin-block-end: var(--nz-space-5);
+}
+
+.mm-sol-rejilla {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: var(--nz-space-6);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .mm-sol-rejilla {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mm-sol-lado {
+    order: -1;
+  }
+}
+
+.mm-sol-lado {
+  position: sticky;
+  inset-block-start: 4.5rem;
+  padding: var(--nz-space-4);
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  background: var(--nz-surface);
+}
+
+/* Campos: dos columnas cuando el ancho lo permite, una cuando no. */
+.mm-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--nz-space-4);
+}
+
+.mm-campos .mm-ancho-doble {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 620px) {
+  .mm-campos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.mm-campo__ayuda {
+  color: var(--nz-text-muted);
+  font-size: var(--nz-text-sm);
+  line-height: 1.45;
+}
+
+.mm-campo__faq {
+  border-block-start: 1px dashed var(--nz-border);
+  padding-block-start: var(--nz-space-2);
+}
+
+.mm-campo__faq summary {
+  cursor: pointer;
+  font-size: var(--nz-text-sm);
+  color: var(--nz-text-muted);
+  list-style: none;
+}
+
+.mm-campo__faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.mm-campo__faq summary::before {
+  content: "? ";
+  font-weight: 600;
+}
+
+.mm-campo__faq[open] summary {
+  color: var(--nz-text);
+}
+
+.mm-campo__faq p {
+  margin: var(--nz-space-2) 0 0;
+  font-size: var(--nz-text-sm);
+  line-height: 1.5;
+}
+
+.mm-campo__faq strong {
+  font-weight: 600;
+}
+
+.mm-campo--error .nz-input,
+.mm-campo--error .nz-select {
+  border-color: var(--nz-danger);
+}
+
+.mm-error {
+  color: var(--nz-danger);
+  font-size: var(--nz-text-sm);
+}
+
+.mm-calculo {
+  background: var(--nz-surface-2);
+  border: 1px dashed var(--nz-border-strong);
+  border-radius: var(--nz-radius-md);
+  padding: var(--nz-space-3);
+  grid-column: 1 / -1;
+}
+
+.mm-solo-lectura {
+  background: var(--nz-surface-2);
+  color: var(--nz-text-muted);
+  cursor: default;
+}
+
+.mm-calculo__cifra {
+  font-size: var(--nz-text-2xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.mm-lista-falta {
+  margin: 0;
+  padding-inline-start: 1.1rem;
+  font-size: var(--nz-text-sm);
+  color: var(--nz-text-muted);
+  line-height: 1.5;
+}
+
+.mm-sol-pie {
+  position: fixed;
+  inset-block-end: 0;
+  inset-inline: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--nz-space-3);
+  padding: var(--nz-space-3) var(--nz-space-5);
+  border-block-start: 1px solid var(--nz-border);
+  background: color-mix(in oklab, var(--nz-bg) 94%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+@media (max-width: 620px) {
+  .mm-sol-pie {
+    flex-wrap: wrap;
+    padding: var(--nz-space-2) var(--nz-space-3);
+  }
+
+  .mm-sol-pie #pie-estado {
+    display: none;
+  }
+}
+
+/* Tabla de documentos: cómoda en escritorio, apilada en móvil. */
+.mm-docs td,
+.mm-docs th {
+  vertical-align: middle;
+}
+
+.mm-docs .mm-doc-acciones {
+  display: flex;
+  gap: var(--nz-space-2);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.mm-firma-caja {
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  padding: var(--nz-space-4);
+  background: var(--nz-surface-2);
+}
+
+.mm-resumen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: var(--nz-space-3);
+}
+
+.mm-resumen__item {
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-md);
+  padding: var(--nz-space-3);
+  background: var(--nz-surface);
+}
+
+.mm-resumen__valor {
+  font-weight: 600;
+}

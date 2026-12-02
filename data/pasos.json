@@ -1,0 +1,246 @@
+{
+  "nota": "Recorrido completo del expediente, en orden. Cada paso indica cuándo ocurre, quién lo hace, qué hay que entregar y el artículo exacto que lo regula.",
+  "pasos": [
+    {
+      "id": "encaje",
+      "n": 1,
+      "fase": "antes",
+      "titulo": "Comprueba si encajas antes de gastar un euro",
+      "cuando": "Antes de nada",
+      "quien": "La empresa",
+      "resumen": "Si el proyecto no cumple los requisitos del artículo 5, no hay solicitud que lo salve. Merece la pena dedicar una hora a descartar.",
+      "que": [
+        "El buque es de tu propiedad o de una sociedad de tu grupo, y va a navegar vinculado a puertos españoles al menos ocho años.",
+        "Puede ser vehículo limpio (electricidad o hidrógeno) o de emisión cero.",
+        "Mejora al menos un 10 % el límite de intensidad de GEI de FuelEU y, si aplica, un 10 % el CII.",
+        "No eres empresa en crisis, no tienes deudas de reintegro y no estás en concurso.",
+        "Tu actividad está en NACE H50.1, H50.2 o H52.22 y tienes establecimiento permanente en España."
+      ],
+      "documentos": [],
+      "citas": ["bases:b5-1", "bases:b6-1", "bases:b7-2"],
+      "aviso": "El proyecto no puede haber empezado antes de presentar la solicitud (efecto incentivador). En compras sí valen opciones de compra o leasing formalizados desde el 1 de enero de 2024."
+    },
+    {
+      "id": "informes",
+      "n": 2,
+      "fase": "antes",
+      "titulo": "Encarga los tres informes acreditados",
+      "cuando": "6-10 semanas antes de presentar",
+      "quien": "Entidad acreditada por ENAC / sociedad de clasificación",
+      "resumen": "Son la parte de la solicitud que más tarda y la que más se olvida. Sin ellos, el expediente queda incompleto y se subsana con diez días de margen.",
+      "que": [
+        "Informe que valide las toneladas de CO₂ abatidas al año (cuantitativo).",
+        "Informe que valide que los costes subvencionables están a precio de mercado.",
+        "Informe de calificación de actividades para el DNSH.",
+        "Para la condición de buque limpio o de cero emisiones: certificado de sociedad de clasificación IACS, del Estado de abanderamiento o de una organización reconocida."
+      ],
+      "documentos": ["informe-co2", "informe-costes", "informe-dnsh", "certificado-clasificacion"],
+      "citas": ["bases:b11-4-i", "bases:b11-4-j", "bases:b11-4-k", "convocatoria:b13-2"],
+      "aviso": "Si el informe no viene de una entidad acreditada por ENAC, no vale. Pide el certificado de acreditación junto con el informe."
+    },
+    {
+      "id": "financiera",
+      "n": 3,
+      "fase": "antes",
+      "titulo": "Calcula tu capacidad financiera",
+      "cuando": "Con las cuentas de los dos últimos ejercicios",
+      "quien": "La empresa",
+      "resumen": "Se puntúa de 0 a 10 con solvencia, autonomía, rentabilidad y cofinanciación. Menos de 5 puntos se considera débil y puede dejar el proyecto fuera aunque el resto esté bien.",
+      "que": [
+        "Cuentas anuales depositadas en el Registro Mercantil de los dos últimos ejercicios.",
+        "Formulario de verificación de capacidad financiera de la sede electrónica.",
+        "Si vas con las cuentas consolidadas de la matriz, carta de patrocinio firmada por ella."
+      ],
+      "documentos": ["cuentas-anuales", "capacidad-financiera"],
+      "citas": ["convocatoria:b8-3-b", "convocatoria:anexo-ii-p1"],
+      "aviso": null
+    },
+    {
+      "id": "solicitud",
+      "n": 4,
+      "fase": "solicitud",
+      "titulo": "Presenta la solicitud en la sede electrónica",
+      "cuando": "4 meses desde el día siguiente a la publicación en el BOE",
+      "quien": "Representante legal con certificado electrónico",
+      "resumen": "Todo va por la sede del Ministerio, en castellano y firmado electrónicamente. El registro te da fecha, hora y número de expediente: ese es el sello que cuenta.",
+      "que": [
+        "Parte A: formulario de solicitud.",
+        "Parte B: documentación administrativa y financiera.",
+        "Parte C: declaración DNSH e informe.",
+        "Parte D: memoria técnica y financiera."
+      ],
+      "documentos": ["parte-a", "parte-b", "parte-c", "parte-d"],
+      "citas": ["convocatoria:b7-2", "convocatoria:b8-2", "bases:b11-3"],
+      "aviso": "Un mismo solicitante puede presentar varios proyectos, pero cada uno con solicitud independiente y solo a una medida."
+    },
+    {
+      "id": "subsanacion",
+      "n": 5,
+      "fase": "evaluacion",
+      "titulo": "Subsana si te lo piden",
+      "cuando": "10 días hábiles desde el requerimiento",
+      "quien": "La empresa",
+      "resumen": "Si falta un papel, te avisan por la sede y tienes diez días hábiles. Si no contestas, te tienen por desistido y se archiva.",
+      "que": [
+        "Revisa a diario el correo de la sede y las notificaciones.",
+        "Aporta exactamente lo que piden, sin añadir nada que reabra la solicitud."
+      ],
+      "documentos": [],
+      "citas": ["bases:b11-6"],
+      "aviso": "No se admiten mejoras de la solicitud una vez cerrado el plazo. Solo aclaraciones."
+    },
+    {
+      "id": "evaluacion",
+      "n": 6,
+      "fase": "evaluacion",
+      "titulo": "Evaluación por el Comité Técnico",
+      "cuando": "Tras el plazo de subsanación",
+      "quien": "Comité Técnico de Valoración",
+      "resumen": "Se puntúan los 100 puntos sobre lo que hayas presentado. No hay fase de entrevista ni de defensa: la memoria es lo que habla por ti.",
+      "que": [
+        "Comprobación de admisibilidad y de requisitos de beneficiario.",
+        "Análisis de elegibilidad de las actividades.",
+        "Informe provisional con la propuesta de adjudicación."
+      ],
+      "documentos": [],
+      "citas": ["bases:b12-7-a", "bases:b13-2", "bases:b13-6"],
+      "aviso": "El Comité puede apoyarse en evaluadores técnicos independientes y en informes de la Abogacía del Estado."
+    },
+    {
+      "id": "alegaciones",
+      "n": 7,
+      "fase": "evaluacion",
+      "titulo": "Alegaciones a la propuesta provisional",
+      "cuando": "10 días hábiles desde la publicación del extracto en el BOE",
+      "quien": "La empresa",
+      "resumen": "Se publica quién entra y con cuántos puntos. Ahí se ve si te han puntuado mal algo y es el momento de discutirlo, con argumentos técnicos.",
+      "que": [
+        "Lee la puntuación criterio a criterio.",
+        "Alega solo sobre lo que puedas acreditar con la documentación ya presentada.",
+        "Si renuncias, tu hueco pasa al siguiente de la lista."
+      ],
+      "documentos": [],
+      "citas": ["bases:b12-7-d", "bases:b12-7-e"],
+      "aviso": null
+    },
+    {
+      "id": "pagos",
+      "n": 8,
+      "fase": "evaluacion",
+      "titulo": "Acredita que pagas a tiempo",
+      "cuando": "15 días hábiles desde la propuesta de resolución definitiva",
+      "quien": "La empresa",
+      "resumen": "Solo si la ayuda pasa de 30.000 euros. Hay que demostrar que cumples los plazos de pago de la Ley 3/2004. Es un trámite que se olvida y deja fuera.",
+      "que": [
+        "Informe de cumplimiento de plazos de pago, con el nivel exigido por la Ley 18/2022.",
+        "Si no llega el informe, se puede perder la condición de beneficiario."
+      ],
+      "documentos": ["plazos-pago"],
+      "citas": ["bases:b14-6"],
+      "aviso": "Aplica a casi todas las ayudas de esta convocatoria: el mínimo por proyecto es 10.000 €, pero la mayoría superan los 30.000 €."
+    },
+    {
+      "id": "resolucion",
+      "n": 9,
+      "fase": "concesion",
+      "titulo": "Resolución y publicación",
+      "cuando": "6 meses desde el fin del plazo de solicitudes",
+      "quien": "Ministerio de Transportes",
+      "resumen": "La resolución pone fin a la vía administrativa. Se publica un extracto en el BOE (que vale como notificación) y el contenido íntegro en la sede. Si no hay resolución en plazo, el silencio es desestimatorio.",
+      "que": [
+        "Lista de solicitudes, admitidas y concedidas con importe y porcentaje.",
+        "Condiciones de la concesión y recursos.",
+        "Publicación en el BOE en los diez días siguientes a la firma."
+      ],
+      "documentos": [],
+      "citas": ["bases:b14-1", "bases:b14-3", "bases:b14-4"],
+      "aviso": "Las bases dicen seis meses desde la publicación de la convocatoria; la convocatoria dice seis meses desde el fin del plazo de solicitudes. La convocatoria concreta la regla para este procedimiento."
+    },
+    {
+      "id": "anticipo",
+      "n": 10,
+      "fase": "concesion",
+      "titulo": "Pide el anticipo y constituye la garantía",
+      "cuando": "Hasta agotar el crédito; garantía en un mes",
+      "quien": "La empresa y una entidad de crédito o sociedad de garantía recíproca",
+      "resumen": "Puedes cobrar hasta el 30 % antes de justificar. No es dinero libre: hay que avalarlo ante la Caja General de Depósitos y devolverlo si no ejecutas.",
+      "que": [
+        "Solicitud de pago anticipado por la sede.",
+        "Aval por el importe anticipado, constituido ante la Caja General de Depósitos.",
+        "Cuenta bancaria comunicada y acreditada."
+      ],
+      "documentos": ["solicitud-anticipo", "aval"],
+      "citas": ["convocatoria:b13-4-a", "convocatoria:b13-4-c", "convocatoria:b13-4-d"],
+      "aviso": null
+    },
+    {
+      "id": "ejecucion",
+      "n": 11,
+      "fase": "ejecucion",
+      "titulo": "Ejecuta el proyecto",
+      "cuando": "Hasta el 31/12/2031",
+      "quien": "La empresa",
+      "resumen": "Compra el buque o haz la obra. En retroadaptaciones, la obra tiene que empezar en los dos años siguientes a la resolución y hay que notificar el inicio en diez días.",
+      "que": [
+        "Contabilidad separada por proyecto.",
+        "Comunicar cualquier cambio de condiciones antes de que acabe el plazo.",
+        "Guardar facturas, justificantes de pago y documentación técnica."
+      ],
+      "documentos": ["contabilidad-separada"],
+      "citas": ["convocatoria:b12", "convocatoria:b14-b", "bases:b15-1-g"],
+      "aviso": "Los pagos tienen que ser reales y efectivos antes del 31/12/2031. Un pago de 2032 no cuenta."
+    },
+    {
+      "id": "seguimiento",
+      "n": 12,
+      "fase": "ejecucion",
+      "titulo": "Informes de seguimiento anuales (solo retroadaptación)",
+      "cuando": "Primer trimestre de cada año",
+      "quien": "Responsable del proyecto y representante legal",
+      "resumen": "En M2 hay que mandar cada año una memoria del estado del proyecto, firmada por el responsable y por el representante legal. El año que empieza la obra es el año de referencia del primer informe.",
+      "que": [
+        "Memoria técnica del grado de cumplimiento.",
+        "Justificación del primer gasto en el año de inicio.",
+        "Firma del responsable de la ejecución y del representante legal."
+      ],
+      "documentos": ["informe-seguimiento"],
+      "citas": ["convocatoria:b14-a", "convocatoria:b14-c", "bases:b22-2"],
+      "aviso": "En M1 (compra) no hay informes anuales, pero sí control posterior."
+    },
+    {
+      "id": "justificacion",
+      "n": 13,
+      "fase": "cierre",
+      "titulo": "Justifica el gasto",
+      "cuando": "3 meses desde el fin de la ejecución",
+      "quien": "La empresa y un auditor inscrito en el ROAC",
+      "resumen": "Se presenta memoria de actuación, cuenta justificativa con informe de auditor, facturas, pagos y reportaje fotográfico. Es la parte que decide si te quedas el dinero.",
+      "que": [
+        "Memoria de actuación con el grado de cumplimiento de los indicadores.",
+        "Cuenta justificativa: relación de gastos, facturas, pagos y tres presupuestos cuando toca.",
+        "Informe de auditor según la Orden EHA/1434/2007.",
+        "Reportaje fotográfico del buque y documentación técnica final."
+      ],
+      "documentos": ["memoria-actuacion", "cuenta-justificativa", "informe-auditor", "reportaje-fotografico"],
+      "citas": ["bases:b22-1", "bases:b22-3-a", "convocatoria:b14-d"],
+      "aviso": "Si no se justifica, se reintegra. Si se justifica solo una parte, el reintegro es parcial cuando se ha ejecutado al menos el 30 % y la parte hecha tiene utilidad propia."
+    },
+    {
+      "id": "control",
+      "n": 14,
+      "fase": "cierre",
+      "titulo": "Control posterior durante ocho años",
+      "cuando": "8 años desde el día siguiente al último pago",
+      "quien": "Ministerio, IGAE y órganos de control",
+      "resumen": "La ayuda no termina con el pago. Durante ocho años pueden pedirte papeles y comprobar el CII, la intensidad de GEI, la bandera, el DNSH y el uso del buque.",
+      "que": [
+        "Documentación disponible y contabilidad separada.",
+        "Respuesta a requerimientos en plazo.",
+        "Cumplimiento del uso del buque y de la bandera durante ocho años."
+      ],
+      "documentos": [],
+      "citas": ["bases:b23-4", "bases:b15-1-f"],
+      "aviso": null
+    }
+  ]
+}

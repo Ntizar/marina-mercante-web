@@ -1,0 +1,213 @@
+/* Recorrido del expediente: línea de tiempo vertical, fichas y FAQ. */
+
+.mm-flujo-cabeza {
+  padding-block-start: var(--nz-space-6);
+}
+
+.mm-fases {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mm-fase {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  gap: var(--nz-space-4);
+  position: relative;
+}
+
+/* La línea que une las fases, dibujada desde el círculo hasta la siguiente. */
+.mm-fase::before {
+  content: "";
+  position: absolute;
+  inset-block: 2.6rem calc(-1 * var(--nz-space-4));
+  inset-inline-start: 1.68rem;
+  width: 1px;
+  background: var(--nz-border);
+}
+
+.mm-fase--ultima::before {
+  display: none;
+}
+
+.mm-fase__marca {
+  position: relative;
+  z-index: 1;
+  padding-block-start: var(--nz-space-4);
+}
+
+.mm-fase__marca span {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid var(--nz-border-strong);
+  background: var(--nz-bg);
+  font-size: var(--nz-text-sm);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.mm-fase__caja {
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  background: var(--nz-surface);
+  padding: var(--nz-space-4) var(--nz-space-5);
+  margin-block-end: var(--nz-space-4);
+}
+
+.mm-fase__cabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--nz-space-3);
+  flex-wrap: wrap;
+  margin-block-end: var(--nz-space-2);
+}
+
+.mm-fase__cabecera h3 {
+  margin: 0;
+}
+
+.mm-fase__caja p {
+  margin: 0 0 var(--nz-space-3);
+  line-height: 1.6;
+  max-width: 68ch;
+}
+
+.mm-fase__columnas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--nz-space-4);
+  padding-block: var(--nz-space-3);
+  border-block: 1px dashed var(--nz-border);
+  margin-block-end: var(--nz-space-3);
+}
+
+.mm-fase__columnas p {
+  margin: var(--nz-space-1) 0 0;
+  font-size: var(--nz-text-sm);
+  color: var(--nz-text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 780px) {
+  .mm-fase__columnas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--nz-space-3);
+  }
+
+  .mm-fase {
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: var(--nz-space-2);
+  }
+
+  .mm-fase::before {
+    inset-inline-start: 1.28rem;
+  }
+
+  .mm-fase__caja {
+    padding: var(--nz-space-3);
+  }
+}
+
+/* Errores que cuestan la ayuda */
+.mm-errores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--nz-space-3);
+}
+
+.mm-errores .nz-article {
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  padding: var(--nz-space-4);
+  background: var(--nz-surface);
+}
+
+.mm-errores p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--nz-text-muted);
+}
+
+/* FAQ */
+.mm-faq {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  background: var(--nz-surface);
+  overflow: hidden;
+}
+
+.mm-faq__item {
+  border-block-end: 1px solid var(--nz-border);
+}
+
+.mm-faq__item:last-child {
+  border-block-end: 0;
+}
+
+.mm-faq__item summary {
+  cursor: pointer;
+  padding: var(--nz-space-3) var(--nz-space-4);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--nz-space-3);
+  list-style: none;
+}
+
+.mm-faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.mm-faq__item summary::after {
+  content: "+";
+  color: var(--nz-text-muted);
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.mm-faq__item[open] summary::after {
+  content: "−";
+}
+
+.mm-faq__item[open] summary {
+  background: var(--nz-surface-2);
+}
+
+.mm-faq__item p {
+  margin: 0;
+  padding: 0 var(--nz-space-4) var(--nz-space-4);
+  line-height: 1.65;
+  color: var(--nz-text-muted);
+  max-width: 72ch;
+}
+
+.mm-flujo-cta {
+  border: 1px solid var(--nz-border);
+  border-radius: var(--nz-radius-lg);
+  padding: var(--nz-space-6);
+  background: var(--nz-surface);
+}
+
+.mm-pie {
+  padding-block: var(--nz-space-6);
+  display: flex;
+  justify-content: space-between;
+  gap: var(--nz-space-4);
+  flex-wrap: wrap;
+}
+
+.mm-pie p {
+  margin: 0;
+  max-width: 60ch;
+}

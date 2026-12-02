@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-nz-theme="light" data-nz-marca="monocromo">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b3d5c' stroke-width='2'%3E%3Cpath d='M3 17c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0M5 13V7l7-3 7 3v6'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solicitud · Ayudas PANDTM</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/marcas/monocromo.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p1-layout.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p2-navigation.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p3-typography.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p4-actions.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p5-forms.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p6-feedback.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p7-overlays.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p8-data.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p12-system.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/solicitud.css">
+</head>
+<body class="nz mm-sol">
+
+<header class="nz-navbar nz-navbar--bordered mm-sol-barra">
+  <a class="nz-navbar__brand" href="index.html">
+    <svg class="nz-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0M5 13V7l7-3 7 3v6"/></svg>
+    Solicitud de ayuda
+  </a>
+  <div class="mm-sol-barra__der">
+    <span class="nz-badge nz-badge--neutral" id="ref">—</span>
+    <span class="nz-badge nz-badge--outline" id="estado">Cargando</span>
+    <span class="nz-text--small nz-text--muted" id="guardado"></span>
+  </div>
+</header>
+
+<div class="mm-sol-aviso" id="aviso" hidden></div>
+
+<main class="nz-container nz-container--app mm-sol-main" id="contenido">
+  <nav class="nz-stepper mm-sol-stepper" id="stepper" aria-label="Pasos"></nav>
+
+  <div class="mm-sol-rejilla">
+    <section class="nz-stack" id="paso" aria-live="polite"></section>
+
+    <aside class="nz-article nz-stack mm-sol-lado" id="lado" aria-label="Estado de la solicitud">
+      <div class="nz-stack">
+        <span class="nz-eyebrow">Tu progreso</span>
+        <div class="nz-progress nz-progress--with-label" id="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="nz-progress__bar" style="width:0%"></div>
+        </div>
+        <p class="nz-text--small nz-text--muted" id="progreso-texto">—</p>
+      </div>
+      <div class="nz-stack" id="pendiente"></div>
+      <div class="nz-stack" id="hitos-caja"></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="mm-sol-pie">
+  <div class="nz-cluster">
+    <button class="nz-btn nz-btn--ghost" id="anterior" type="button">Anterior</button>
+    <button class="nz-btn nz-btn--ghost" id="guardar" type="button">Guardar</button>
+  </div>
+  <div class="nz-cluster">
+    <span class="nz-text--small nz-text--muted" id="pie-estado"></span>
+    <button class="nz-btn nz-btn--brand" id="siguiente" type="button">Continuar</button>
+    <button class="nz-btn nz-btn--brand" id="enviar" type="button" hidden>Enviar solicitud</button>
+  </div>
+</footer>
+
+<script src="js/demo-aviso.js"></script>
+<script src="js/solicitud.js"></script>
+</body>
+</html>

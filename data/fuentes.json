@@ -1,0 +1,321 @@
+{
+  "actualizado": "2026-12-02",
+  "nota": "Catálogo de normas citadas por las bases y la convocatoria. Cada enlace apunta al texto oficial (BOE, EUR-Lex, OMI o el organismo). El estado HTTP se comprueba con tools/verificar_fuentes.py y se guarda en data/fuentes_estado.json.",
+  "fuentes": [
+    {
+      "id": "ley38",
+      "corto": "Ley 38/2003",
+      "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977",
+      "nota": "Régimen general de subvenciones: procedimiento, justificación, reintegro y sanciones."
+    },
+    {
+      "id": "rd887",
+      "corto": "RD 887/2006",
+      "titulo": "Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, General de Subvenciones",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2006-13371",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371",
+      "nota": "Desarrollo reglamentario: cuenta justificativa, subcontratación, reintegro."
+    },
+    {
+      "id": "ley39",
+      "corto": "Ley 39/2015",
+      "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+      "nota": "Tramitación electrónica, notificaciones, silencio administrativo y recursos."
+    },
+    {
+      "id": "ley40",
+      "corto": "Ley 40/2015",
+      "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+      "nota": "Organización y funcionamiento del sector público; órganos colegiados."
+    },
+    {
+      "id": "ley47",
+      "corto": "Ley 47/2003",
+      "titulo": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614",
+      "nota": "Créditos presupuestarios y distribución por anualidades."
+    },
+    {
+      "id": "ley9-2017",
+      "corto": "Ley 9/2017",
+      "titulo": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+      "nota": "Aplicable si en la ejecución se celebran contratos sometidos a esta ley."
+    },
+    {
+      "id": "ley3-2004",
+      "corto": "Ley 3/2004",
+      "titulo": "Ley 3/2004, de 29 de diciembre, de lucha contra la morosidad en las operaciones comerciales",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2004-21830",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830",
+      "nota": "Plazos de pago que se acreditan para ayudas de más de 30.000 euros."
+    },
+    {
+      "id": "ley18-2022",
+      "corto": "Ley 18/2022",
+      "titulo": "Ley 18/2022, de 28 de septiembre, de creación y crecimiento de empresas",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2022-15818",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-15818",
+      "nota": "Nivel de cumplimiento de plazos de pago exigido (disposición final sexta)."
+    },
+    {
+      "id": "rdl2-2011",
+      "corto": "RDL 2/2011",
+      "titulo": "Real Decreto Legislativo 2/2011, de 5 de septiembre, por el que se aprueba el Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2011-16467",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467",
+      "nota": "Define navegación interior y cabotaje en su artículo 8."
+    },
+    {
+      "id": "lo3-2018",
+      "corto": "LOPDGDD 3/2018",
+      "titulo": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2018-16673",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "nota": "Tratamiento de datos personales de solicitantes y beneficiarios."
+    },
+    {
+      "id": "ley19-2013",
+      "corto": "Ley 19/2013",
+      "titulo": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2013-12887",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+      "nota": "Publicidad de las subvenciones concedidas."
+    },
+    {
+      "id": "r651-2014",
+      "corto": "Reglamento (UE) 651/2014",
+      "titulo": "Reglamento (UE) n.º 651/2014 de la Comisión, de 17 de junio de 2014, por el que se declaran determinadas categorías de ayudas compatibles con el mercado interior",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32014R0651",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/651/oj",
+      "nota": "Reglamento general de exención por categorías (RGEC). Artículo 36 ter: ayudas a vehículos limpios y su retroadaptación. Artículo 2: definiciones de vehículo limpio y de emisión cero."
+    },
+    {
+      "id": "r2023-1805",
+      "corto": "Reglamento (UE) 2023/1805",
+      "titulo": "Reglamento (UE) 2023/1805 del Parlamento Europeo y del Consejo, de 13 de septiembre de 2023, relativo al uso de combustibles renovables y combustibles hipocarbónicos en el transporte marítimo (FuelEU Maritime)",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32023R1805",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1805/oj",
+      "nota": "Su artículo 4.2 fija el límite de intensidad de GEI de la energía utilizada a bordo que citan las bases."
+    },
+    {
+      "id": "r2020-852",
+      "corto": "Reglamento (UE) 2020/852",
+      "titulo": "Reglamento (UE) 2020/852 del Parlamento Europeo y del Consejo, de 18 de junio de 2020, relativo al establecimiento de un marco para facilitar las inversiones sostenibles (Reglamento de taxonomía)",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32020R0852",
+      "url": "https://eur-lex.europa.eu/eli/reg/2020/852/oj",
+      "nota": "Artículo 9: objetivos medioambientales. Artículo 17: principio DNSH."
+    },
+    {
+      "id": "dir2003-87",
+      "corto": "Directiva 2003/87/CE",
+      "titulo": "Directiva 2003/87/CE del Parlamento Europeo y del Consejo, de 13 de octubre de 2003, por la que se establece un régimen para el comercio de derechos de emisión de gases de efecto invernadero en la Unión (RCDE)",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32003L0087",
+      "url": "https://eur-lex.europa.eu/eli/dir/2003/87/oj",
+      "nota": "El transporte marítimo quedó incluido con efectos desde el 1 de enero de 2024. Su artículo 3, letra z), define «puerto de escala»."
+    },
+    {
+      "id": "r2015-1589",
+      "corto": "Reglamento (UE) 2015/1589",
+      "titulo": "Reglamento (UE) 2015/1589 del Consejo, de 13 de julio de 2015, por el que se establecen normas detalladas para la aplicación del artículo 108 del Tratado de Funcionamiento de la Unión Europea",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32015R1589",
+      "url": "https://eur-lex.europa.eu/eli/reg/2015/1589/oj",
+      "nota": "Procedimiento de ayudas de Estado y órdenes de recuperación."
+    },
+    {
+      "id": "r2018-1046",
+      "corto": "Reglamento (UE) 2018/1046",
+      "titulo": "Reglamento (UE) 2018/1046 del Parlamento Europeo y del Consejo, de 18 de julio de 2018, sobre las normas financieras aplicables al presupuesto general de la Unión",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32018R1046",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1046/oj",
+      "nota": "Artículo 191: principio de concesión no acumulativa y prohibición de doble financiación."
+    },
+    {
+      "id": "r2017-352",
+      "corto": "Reglamento (UE) 2017/352",
+      "titulo": "Reglamento (UE) 2017/352 del Parlamento Europeo y del Consejo, de 15 de febrero de 2017, por el que se crea un marco para la prestación de servicios portuarios",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32017R0352",
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/352/oj",
+      "nota": "Su artículo 1.2 enumera los servicios portuarios que puntúan en el criterio TR.2."
+    },
+    {
+      "id": "rce1893-2006",
+      "corto": "Reglamento (CE) 1893/2006",
+      "titulo": "Reglamento (CE) n.º 1893/2006 del Parlamento Europeo y del Consejo, de 20 de diciembre de 2006, por el que se establece la nomenclatura estadística de actividades económicas NACE Revisión 2",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32006R1893",
+      "url": "https://eur-lex.europa.eu/eli/reg/2006/1893/oj",
+      "nota": "Códigos H50.1, H50.2 y H52.22 que deben encuadrar la actividad del beneficiario."
+    },
+    {
+      "id": "dir2013-34",
+      "corto": "Directiva 2013/34/UE",
+      "titulo": "Directiva 2013/34/UE del Parlamento Europeo y del Consejo, de 26 de junio de 2013, sobre los estados financieros anuales, los estados financieros consolidados y otros estados afines",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32013L0034",
+      "url": "https://eur-lex.europa.eu/eli/dir/2013/34/oj",
+      "nota": "Su artículo 2.9 define «sociedad matriz», a la que las bases permiten como beneficiaria."
+    },
+    {
+      "id": "red2",
+      "corto": "Directiva (UE) 2018/2001",
+      "titulo": "Directiva (UE) 2018/2001 del Parlamento Europeo y del Consejo, de 11 de diciembre de 2018, relativa al fomento del uso de energía procedente de fuentes renovables (RED II)",
+      "tipo": "Unión Europea",
+      "referencia": "CELEX 32018L2001",
+      "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj",
+      "nota": "Define los combustibles renovables de origen no biológico (RFNBO) en su artículo 2, punto 36."
+    },
+    {
+      "id": "omi-estrategia",
+      "corto": "Estrategia OMI 2023",
+      "titulo": "2023 IMO Strategy on Reduction of GHG Emissions from Ships (resolución MEPC.377(80))",
+      "tipo": "Internacional",
+      "referencia": "MEPC.377(80)",
+      "url": "https://www.imo.org/es/ourwork/environment/pages/2023-imo-strategy-on-reduction-of-ghg-emissions-from-ships.aspx",
+      "nota": "Objetivos de reducción de GEI del transporte marítimo internacional: 20 % (procurando 25 %) en 2030, 70 % (75 %) en 2040 y cero neto en 2050, respecto a 2008."
+    },
+    {
+      "id": "mepc-327",
+      "corto": "Resolución MEPC.327(75)",
+      "titulo": "Resolución MEPC.327(75): invitación a los Estados a elaborar planes de acción nacionales de reducción de GEI",
+      "tipo": "Internacional",
+      "referencia": "MEPC.327(75)",
+      "url": "https://www.imo.org/en/OurWork/Environment/Pages/Improving%20the%20energy%20efficiency%20of%20ships.aspx",
+      "nota": "Página de la OMI sobre eficiencia energética: directrices EEDI, EEXI y SEEMP."
+    },
+    {
+      "id": "mepc-364",
+      "corto": "Resolución MEPC.364(79)",
+      "titulo": "Directrices de 2022 sobre el método de cálculo del EEDI obtenido para buques nuevos",
+      "tipo": "Internacional",
+      "referencia": "MEPC.364(79)",
+      "url": "https://www.imo.org/en/OurWork/Environment/Pages/Improving%20the%20energy%20efficiency%20of%20ships.aspx",
+      "nota": "Página de la OMI sobre eficiencia energética: directrices EEDI, EEXI y SEEMP."
+    },
+    {
+      "id": "mepc-350",
+      "corto": "Resolución MEPC.350(78)",
+      "titulo": "Directrices de 2022 sobre el método de cálculo del EEXI obtenido",
+      "tipo": "Internacional",
+      "referencia": "MEPC.350(78)",
+      "url": "https://www.imo.org/en/OurWork/Environment/Pages/Improving%20the%20energy%20efficiency%20of%20ships.aspx",
+      "nota": "Página de la OMI sobre eficiencia energética: directrices EEDI, EEXI y SEEMP."
+    },
+    {
+      "id": "marpol",
+      "corto": "MARPOL Anexo VI",
+      "titulo": "Convenio MARPOL 73/78 (instrumento de adhesión de España)",
+      "tipo": "Internacional",
+      "referencia": "MARPOL VI, regla 28",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-20010",
+      "nota": "Anexo VI: contaminación atmosférica. Regla 28: indicador CII."
+    },
+    {
+      "id": "pandtm",
+      "corto": "PANDTM",
+      "titulo": "Plan de Acción Nacional para la Descarbonización del Transporte Marítimo (PANDTM)",
+      "tipo": "Estatal",
+      "referencia": "Aprobado el 18/11/2025",
+      "url": "https://www.transportes.gob.es/maritimo",
+      "nota": "Plan sectorial del MITMS. Las bases lo citan en su artículo 3.1.e y fijan su dotación en 250 millones de euros para 2026-2030."
+    },
+    {
+      "id": "consejo-ministros",
+      "corto": "Consejo de Ministros 18/11/2025",
+      "titulo": "Referencia del Consejo de Ministros de 18 de noviembre de 2025",
+      "tipo": "Estatal",
+      "referencia": "La Moncloa",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2025/20251118-referencia-rueda-de-prensa-ministros.aspx",
+      "nota": "Fecha de aprobación del PANDTM que recogen las bases reguladoras."
+    },
+    {
+      "id": "sede",
+      "corto": "Sede electrónica MITMS",
+      "titulo": "Sede Electrónica del Ministerio de Transportes y Movilidad Sostenible",
+      "tipo": "Organismo",
+      "referencia": "sede.transportes.gob.es",
+      "url": "https://sede.transportes.gob.es/",
+      "nota": "Canal único de presentación de solicitudes y de la documentación de cada trámite."
+    },
+    {
+      "id": "dgmm",
+      "corto": "DG Marina Mercante",
+      "titulo": "Dirección General de la Marina Mercante",
+      "tipo": "Organismo",
+      "referencia": "MITMS",
+      "url": "https://www.transportes.gob.es/marina-mercante/organizacion-y-funciones/direccion-general-de-la-marina-mercante",
+      "nota": "Órgano instructor del procedimiento."
+    },
+    {
+      "id": "enac",
+      "corto": "ENAC",
+      "titulo": "Entidad Nacional de Acreditación",
+      "tipo": "Organismo",
+      "referencia": "ENAC",
+      "url": "https://www.enac.es/",
+      "nota": "Acredita a las entidades que firman los informes de CO₂ abatido, de costes de mercado y de DNSH."
+    },
+    {
+      "id": "iacs",
+      "corto": "IACS",
+      "titulo": "International Association of Classification Societies",
+      "tipo": "Organismo",
+      "referencia": "IACS",
+      "url": "https://iacs.org.uk/",
+      "nota": "Sus sociedades de clasificación certifican la condición de buque limpio o de cero emisiones."
+    },
+    {
+      "id": "cgd",
+      "corto": "Caja General de Depósitos",
+      "titulo": "Caja General de Depósitos",
+      "tipo": "Organismo",
+      "referencia": "Tesoro Público",
+      "url": "https://www.tesoro.es/caja-general-de-depositos/caja-general-de-depositos",
+      "nota": "Ante ella se constituye el aval que garantiza el pago anticipado."
+    },
+    {
+      "id": "eha1434",
+      "corto": "Orden EHA/1434/2007",
+      "titulo": "Orden EHA/1434/2007, de 17 de mayo, por la que se aprueba la norma de actuación de los auditores de cuentas en la revisión de cuentas justificativas de subvenciones",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2007-10485",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-10485",
+      "nota": "Alcance y contenido del informe de auditor de la cuenta justificativa."
+    },
+    {
+      "id": "eha2261",
+      "corto": "Orden EHA/2261/2007",
+      "titulo": "Orden EHA/2261/2007, de 17 de julio, por la que se regula el empleo de medios electrónicos en la justificación de las subvenciones",
+      "tipo": "Estatal",
+      "referencia": "BOE-A-2007-14331",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-14331",
+      "nota": "Forma de presentación telemática de la justificación."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+/* Marina Mercante — ajustes propios sobre Aurora. Solo tokens del sistema. */
+
+/* Fichas del glosario: <details> nativo sin marcador del navegador */
+.mm-ficha > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.mm-ficha > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mm-ficha[open] > summary {
+  margin-block-end: var(--nz-space-3);
+}
+
+/* Al abrir un ancla desde una cita, que el titular no quede debajo del navbar */
+.mm-seccion {
+  scroll-margin-block-start: var(--nz-space-8);
+}
+
+.mm-seccion > .nz-h2 {
+  margin-block-end: var(--nz-space-2);
+}
+
+/* Cifras alineadas en las tablas de datos */
+.mm-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* El texto literal de una norma se lee mejor con algo de aire y filete */
+.mm-literal {
+  border-inline-start: 2px solid var(--nz-border);
+  padding-inline-start: var(--nz-space-3);
+}
+
+/* En el drawer de ancla, la tabla del anexo puede ser ancha */
+.mm-tabla-ancla .nz-table {
+  font-size: 13px;
+}
+
+/* Tablas anchas (hoja de cálculo) dentro de una columna flex: que scrollee el wrap,
+   no el documento. Sin retocar la clase del sistema. */
+.mm-tabla-ancha {
+  min-inline-size: 0;
+  width: 100%;
+  max-inline-size: 100%;
+}
+
+.mm-tabla-ancha .nz-table {
+  min-inline-size: 1243px;
+}
+
+/* El panel del drawer, aparcado con translateX(100%), suma su ancho al documento
+   y saca barra horizontal en móvil. Se monta solo cuando está abierto. */
+.mm-drawer {
+  display: none;
+}
+
+.mm-drawer.mm-abierto {
+  display: block;
+}
+
+/* En móvil los ocho enlaces del menú se van a tres líneas. Una sola línea con
+   desplazamiento horizontal ocupa menos y no esconde nada. */
+@media (max-width: 720px) {
+  .mm-nav-scroll {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: 100%;
+  }
+
+  .mm-nav-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mm-nav-scroll .nz-navbar__link {
+    white-space: nowrap;
+  }
+}
+
+/* Rejillas donde cada tarjeta mide lo suyo: sin esto, abrir una ficha estira
+   a sus vecinas y deja huecos blancos enormes. */
+.mm-grid-start {
+  align-items: start;
+}
+
+/* El resultado del test se queda a la vista mientras se marcan las casillas. */
+.mm-sticky {
+  position: sticky;
+  inset-block-start: var(--nz-space-4);
+}

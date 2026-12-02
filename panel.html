@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es" data-nz-theme="light" data-nz-marca="monocromo">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b3d5c' stroke-width='2'%3E%3Cpath d='M3 17c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0M5 13V7l7-3 7 3v6'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de gestión · Ayudas PANDTM</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/marcas/monocromo.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p1-layout.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p2-navigation.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p3-typography.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p4-actions.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p5-forms.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p6-feedback.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p7-overlays.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p8-data.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v10.10.0/packs/p12-system.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body class="nz mm-panel">
+
+<header class="nz-navbar nz-navbar--bordered">
+  <a class="nz-navbar__brand" href="index.html">
+    <svg class="nz-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0M5 13V7l7-3 7 3v6"/></svg>
+    Gestión de expedientes
+  </a>
+  <div class="nz-cluster">
+    <button class="nz-btn nz-btn--ghost nz-btn--sm" id="nueva" type="button">Nueva solicitud</button>
+    <button class="nz-btn nz-btn--outline nz-btn--sm" id="exportar" type="button">Exportar a Excel</button>
+    <button class="nz-btn nz-btn--outline nz-btn--sm" id="recargar" type="button">Actualizar</button>
+  </div>
+</header>
+
+<main class="nz-container nz-container--app nz-stack nz-stack--loose" id="contenido">
+
+  <div class="nz-stack">
+    <h1 class="nz-title nz-title--1">Ayudas a la descarbonización</h1>
+    <p class="nz-text--muted">PANDTM fase I · seguimiento de solicitudes, documentación y plazos.</p>
+  </div>
+
+  <section class="mm-kpis" id="kpis" aria-label="Indicadores"></section>
+
+  <section class="nz-stack" aria-label="Filtros">
+    <div class="nz-cluster mm-filtros">
+      <div class="nz-input--search" style="flex:1 1 16rem">
+        <input class="nz-input" id="buscar" type="search" placeholder="Buscar por empresa, NIF, buque o referencia" aria-label="Buscar">
+      </div>
+      <div class="nz-cluster" id="filtro-estado" role="group" aria-label="Filtrar por estado"></div>
+    </div>
+  </section>
+
+  <section class="nz-stack" aria-label="Expedientes">
+    <div class="nz-cluster" style="justify-content:space-between">
+      <span class="nz-eyebrow" id="cuenta">—</span>
+      <span class="nz-text--small nz-text--muted" id="actualizado"></span>
+    </div>
+    <div class="nz-table-wrap mm-tabla-ancha" id="tabla-caja"></div>
+  </section>
+</main>
+
+<div class="nz-drawer nz-drawer--lg mm-drawer" id="detalle">
+  <input type="checkbox" id="dr-detalle" hidden>
+  <label class="nz-drawer__scrim" for="dr-detalle" aria-label="Cerrar"></label>
+  <aside class="nz-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="det-titulo">
+    <header class="nz-drawer__header">
+      <div class="nz-stack nz-stack--tight">
+        <span class="nz-eyebrow" id="det-ref">—</span>
+        <h2 class="nz-title nz-title--3" id="det-titulo">Expediente</h2>
+      </div>
+      <label class="nz-btn nz-btn--ghost nz-btn--sm" for="dr-detalle">Cerrar</label>
+    </header>
+    <div class="nz-drawer__body nz-stack nz-stack--loose" id="det-cuerpo"></div>
+  </aside>
+</div>
+
+<script src="js/demo-aviso.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>
