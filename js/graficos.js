@@ -137,7 +137,8 @@
     var y2 = 96, maxSub = 40, kSub = (X1 - X0 - 260 - 130) / maxSub;  /* 130 px de aire para la etiqueta */
     subs.forEach(function (o, i) {
       var yy = y2 + i * 40, w = o.s.puntos * kSub;
-      c += t(0, yy + 14, o.s.nombre, { size: 12.5, weight: 500 });
+      var etiqueta = o.s.nombre.length > 40 ? o.s.nombre.slice(0, 39).replace(/\s+$/, '') + '…' : o.s.nombre;
+      c += t(0, yy + 14, etiqueta, { size: 12.5, weight: 500 });
       c += rect(258, yy, X1 - X0 - 258, 20, { fill: '#f3f1ec' });
       c += rect(258, yy, w, 20, { fill: o.s.hueco ? '#fff' : o.color, stroke: o.s.hueco ? o.color : null, dash: o.s.hueco ? '3 2' : null });
       c += t(258 + w + 8, yy + 14, o.s.puntos + (o.s.hueco ? ' · sin escala publicada' : ''), { size: 11.5, fill: o.s.hueco ? AVISO : SUAVE, mono: true });
