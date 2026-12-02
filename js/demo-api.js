@@ -12,6 +12,15 @@
   const json = (cuerpo, status = 200) =>
     new Response(JSON.stringify(cuerpo), { status, headers: { "Content-Type": "application/json" } });
 
+  // El formulario necesita un expediente en la URL: en la demo se abre el de ejemplo.
+  if (/solicitud\.html$/.test(location.pathname)) {
+    const p = new URLSearchParams(location.search);
+    if (!p.get("ref") && !p.get("t") && !p.get("k")) {
+      location.replace("solicitud.html?ref=" + encodeURIComponent(PRIMERA) + "&t=demo");
+      return;
+    }
+  }
+
   // El panel exige una clave para arrancar; en la demo vale cualquiera.
   try { localStorage.setItem("mm-clave", "demo"); } catch { /* modo privado */ }
 
