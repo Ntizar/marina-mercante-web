@@ -339,6 +339,6 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pintar);
   else pintar();
-  var t = null;
-  window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(pintar, 200); });
+  var temporizador = null;
+  window.addEventListener('resize', function () { clearTimeout(temporizador); temporizador = setTimeout(pintar, 200); });
 })();
